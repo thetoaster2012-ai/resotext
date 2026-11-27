@@ -1,0 +1,14 @@
+/home/ciy/Downloads/resotext/bin/Debug/net10.0/resotext
+/home/ciy/Downloads/resotext/bin/Debug/net10.0/resotext.deps.json
+/home/ciy/Downloads/resotext/bin/Debug/net10.0/resotext.runtimeconfig.json
+/home/ciy/Downloads/resotext/bin/Debug/net10.0/resotext.dll
+/home/ciy/Downloads/resotext/bin/Debug/net10.0/resotext.pdb
+/home/ciy/Downloads/resotext/obj/Debug/net10.0/resotext.GeneratedMSBuildEditorConfig.editorconfig
+/home/ciy/Downloads/resotext/obj/Debug/net10.0/resotext.AssemblyInfoInputs.cache
+/home/ciy/Downloads/resotext/obj/Debug/net10.0/resotext.AssemblyInfo.cs
+/home/ciy/Downloads/resotext/obj/Debug/net10.0/resotext.csproj.CoreCompileInputs.cache
+/home/ciy/Downloads/resotext/obj/Debug/net10.0/resotext.dll
+/home/ciy/Downloads/resotext/obj/Debug/net10.0/refint/resotext.dll
+/home/ciy/Downloads/resotext/obj/Debug/net10.0/resotext.pdb
+/home/ciy/Downloads/resotext/obj/Debug/net10.0/resotext.genruntimeconfig.cache
+/home/ciy/Downloads/resotext/obj/Debug/net10.0/ref/resotext.dll

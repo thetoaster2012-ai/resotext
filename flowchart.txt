@@ -1,0 +1,24 @@
+fetch next char:
+    is 0x02?:
+        fetch next char:
+            char doesnt match channel:
+                ignore until 0x03, then repeat from start
+            char matches selected channel:
+                add characters to buffer until 0x03, then repeat from start
+    isnt 0x02:
+        repeat from start
+
+encoding special:
+    0x10-0x18:
+        replace with in order:
+            <color=black>
+            <color=red>
+            <color=green>
+            <color=yellow>
+            <color=blue>
+            <color=magenta>
+            <color=cyan>
+            <color=white>
+            </color>
+    newlines:
+        ignore newlines
