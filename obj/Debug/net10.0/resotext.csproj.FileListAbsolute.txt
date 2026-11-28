@@ -12,3 +12,4 @@
 /home/ciy/Downloads/resotext/obj/Debug/net10.0/resotext.pdb
 /home/ciy/Downloads/resotext/obj/Debug/net10.0/resotext.genruntimeconfig.cache
 /home/ciy/Downloads/resotext/obj/Debug/net10.0/ref/resotext.dll
+/home/ciy/Downloads/resotext/obj/Debug/net10.0/resotext.sourcelink.json

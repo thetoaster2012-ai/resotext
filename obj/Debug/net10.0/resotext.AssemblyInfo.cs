@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("resotext")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e453c72d9dbf377e1fcdbd324deb3b989c943dc7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8564fa3c4304e7b3f3514f99b80ab8d3a4d11ac3")]
 [assembly: System.Reflection.AssemblyProductAttribute("resotext")]
 [assembly: System.Reflection.AssemblyTitleAttribute("resotext")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
