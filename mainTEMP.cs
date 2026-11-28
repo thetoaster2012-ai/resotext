@@ -80,9 +80,13 @@ try
         {
             Console.WriteLine();
         path++;
-        if(!File.Exists("pages/"+path+".rtx"))
+        while(!File.Exists("pages/"+path+".rtx"))
         {
-            path=0;
+            path++;
+            if(path>255)
+            {
+                path=0;
+            }
         }
         pos=0;
         current=File.ReadAllBytes("pages/"+path+".rtx");
